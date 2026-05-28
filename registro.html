@@ -1,0 +1,57 @@
+<html>
+  <head>
+    <title>Registro</title>
+  </head>
+  <body>
+    <h1>Registro cliente</h1>
+    <form action="registro.php" method="post">
+      <label for="idcliente">ID Cliente:</label>
+      <input type="number" id="idcliente" name="idcliente" required />
+      <br />
+
+      <label for="username">Nombre de usuario:</label>
+      <input
+        type="text"
+        id="username"
+        name="username"
+        required
+        value="nombre de usuario"
+        disabled
+      />
+      <i class="fa-solid fa-lock"></i>
+      <br />
+      <select
+        nomenclatura="nomenclatura"
+        id="nomenclatura"
+        name="nomenclatura"
+        required
+      >
+        <option value="">Seleccione una opción</option>
+        <option value="Calle">Calle</option>
+        <option value="Carrera">Carrera</option>
+        <option value="Transversal">Transversal</option>
+        <option value="Avenida">Avenida</option>
+      </select>
+      <input type="number" id="numeracion" name="numeracion" required />
+
+      <select
+        cardinales="cardinales"
+        id="cardinales"
+        name="cardinales"
+        required
+      >
+        <option value="">Seleccione una opción</option>
+        <option value="Norte">Norte</option>
+        <option value="Sur">Sur</option>
+        <option value="Este">Este</option>
+        <option value="Oeste">Oeste</option>
+      </select>
+      <br />
+      <label for="email">Correo electrónico:</label>
+      <br />
+      <input type="email" id="email" name="email" required />
+      <input type="submit" value="Registrar" />
+      <input type="reset" value="Cancelar" />
+    </form>
+  </body>
+</html>

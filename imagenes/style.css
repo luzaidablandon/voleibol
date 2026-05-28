@@ -1,0 +1,108 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e6d8a8; /* beige suave */
+}
+
+/* HEADER */
+.header {
+    background-color: #8a7500; /* amarillo oscuro */
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.titulo {
+    font-size: 1.7rem;
+    font-weight: bold;
+    margin-left: 12px;
+}
+
+.boton {
+    background-color: #5c5a3d;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.boton:hover {
+    background-color: #7a774f;
+}
+
+/* LOGO */
+.logo {
+    width: 120px;
+    margin-right: 20px;
+}
+
+/* TEXTO HEADER */
+.header-texto h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.header-texto p {
+    margin: 5px 0 0;
+}
+
+/* MENU BOTONES */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.menu a {
+    background-color: #5c5a3d;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.menu a:hover {
+    background-color: #7a774f;
+}
+
+/* BUSCADOR */
+.busqueda {
+    display: flex;
+    justify-content: center;
+    margin: 40px;
+    gap: 10px;
+}
+
+.busqueda input {
+    padding: 12px;
+    width: 250px;
+    border-radius: 20px;
+    border: none;
+}
+
+.buscador button {
+    padding: 12px 20px;
+    background-color: #5c5a3d;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+
+
+/* FOOTER */
+.footer {
+    background-color: #53af89;
+    color: rgba(228, 217, 217, 0.952);
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}

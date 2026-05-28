@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #a30c0c;
+}
+header {
+  background-color: #7c7777;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+}
+nav {
+  background-color: #333;
+  overflow: hidden;
+}
+img {
+  max-width: 50%;
+  height: auto;
+  object-fit: cover;
+}
+h1, h2 {
+  color: #333;
+}
+p {
+  color: #494949;
+  line-height: 1.6;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  align-self: center;
+}
